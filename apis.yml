@@ -1,0 +1,28 @@
+aid: cryptopapi-dev
+name: Crypto Papi
+description: 'Crypto Papi is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/cryptopapi-dev/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-27'
+modified: '2026-12-27'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://cryptopapi.dev
+- type: Documentation
+  url: https://cryptopapi.dev/openapi.json
+x-submission-notes: Base https://cryptopapi.dev; MCP /mcp; docs /en/docs. Prices are a median across exchanges
+  it follows.
+x-submission-probe: OpenAPI 3.1 v1.3.0 (43 paths), llms.txt, mcp.json 200; MCP initialize 200
